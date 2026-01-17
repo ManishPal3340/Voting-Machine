@@ -41,5 +41,30 @@ The main objective of this project is to:
 
 ---
 
-## 🗂️ Project Structure
+🗂️ Database Design (MySQL)
+📌 Database Name
+CREATE DATABASE voting_db;
+USE voting_db;
+
+📌 Voter Table
+CREATE TABLE voters (
+    voter_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    age INT,
+    has_voted BOOLEAN DEFAULT FALSE
+);
+
+📌 Candidate Table
+CREATE TABLE candidates (
+    candidate_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    party VARCHAR(100),
+    votes INT DEFAULT 0
+);
+
+📌 Insert Sample Candidates
+INSERT INTO candidates (name, party) VALUES
+('Rahul Sharma', 'Party A'),
+('Amit Kumar', 'Party B'),
+('Neha Singh', 'Party C');
 
